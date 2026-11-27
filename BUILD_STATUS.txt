@@ -1,0 +1,12 @@
+RADVOR GLASS 2.0.0 - DELIVERY STATUS
+
+Source rebuild: completed
+Project structure: checked
+Kotlin source syntax: lightweight parser check passed (no syntax/brace errors found)
+ZIP archive integrity: will be checked at packaging
+Android Gradle build: NOT RUN
+APK: NOT GENERATED
+
+Reason: the execution environment has no Android SDK and no Gradle installation. The original upload also omitted gradle-wrapper.jar. A Gradle 8.7 wrapper configuration and helper scripts are included; generate the wrapper JAR with `gradle wrapper --gradle-version 8.7` from a machine with Gradle 8.7, or build from Android Studio with a configured local Gradle installation.
+
+Important product limitation: Facebook website internals are not modified. Liquid Glass customization applies to the native RADVOR shell, navigation, settings, dialogs, and previews. Facebook's own web content retains Facebook's styles.
