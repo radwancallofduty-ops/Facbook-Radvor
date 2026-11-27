@@ -45,7 +45,6 @@ class MainActivity : ComponentActivity() {
                 onDispose {
                     webView.stopLoading()
                     webView.webChromeClient = null
-                    webView.webViewClient = null
                     webView.destroy()
                 }
             }
